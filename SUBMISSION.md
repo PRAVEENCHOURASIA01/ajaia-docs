@@ -1,7 +1,7 @@
 # Submission: Ajaia AI-Native Full Stack Developer Assignment
 
 **Candidate:** Praveen Chourasia
-**Live app:** https://REPLACE-WITH-YOUR-VERCEL-URL.vercel.app
+**Live app:** https://ajaia-docs-ebon-mu.vercel.app
 **Walkthrough video:** see `VIDEO_URL.txt`
 
 ## Test accounts (mocked auth, no password)
