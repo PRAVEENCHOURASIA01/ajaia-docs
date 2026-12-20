@@ -20,8 +20,8 @@ Sign-in is mocked: click an account on the sign-in page. There is no password.
 
 ## Suggested review flow (about 5 minutes)
 
-1. Sign in as **Alice**, create a document, and type some text using bold, headings and lists. Wait for the "Saved" indicator, then refresh to see that the formatting persists.
-2. Click **Import** and upload `samples/meeting-notes.md` from the repo. It opens as a new formatted document.
+1. Sign in as **Alice**, create a document, and type some text using bold, headings and lists. Wait for "All changes saved", then refresh to see that the formatting persists.
+2. Click **Import file** and upload `samples/meeting-notes.md` from the repo. It opens as a new formatted document.
 3. In a document, click **Share** and add `bob@ajaia.dev` as **Can view**.
 4. Sign out, then sign in as **Bob**. The document is listed under **Shared with me** and opens read-only, with no toolbar.
 5. Sign back in as Alice, change Bob to **Can edit**, and confirm that Bob can now edit.
