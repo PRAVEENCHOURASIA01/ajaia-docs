@@ -2,6 +2,7 @@
 
 **Candidate:** Praveen Chourasia
 **Live app:** https://ajaia-docs-ebon-mu.vercel.app
+**Google Drive folder:** https://drive.google.com/drive/folders/1gDByp9epUQaEnps-z2q3CPtcbLswnfr4?usp=sharing
 **Walkthrough video:** https://drive.google.com/file/d/1tRIzjMLes-Wqn-jhe9r600SrCSVqT8wD/view?usp=sharing (also in `VIDEO_URL.txt`)
 
 ## Test accounts (mocked auth, no password)
