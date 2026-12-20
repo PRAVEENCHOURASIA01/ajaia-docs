@@ -1,0 +1,6 @@
+Release checklist
+
+Verify autosave works after refresh.
+Confirm shared documents appear for the recipient.
+
+Plain text files become paragraphs; blank lines split paragraphs.
