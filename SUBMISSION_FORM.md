@@ -3,6 +3,7 @@
 **Candidate:** Praveen Chourasia
 **Live app:** https://ajaia-docs-ebon-mu.vercel.app
 **GitHub repo:** https://github.com/PRAVEENCHOURASIA01/ajaia-docs
+**Walkthrough video (4:57, silent with on-screen labels):** https://drive.google.com/file/d/1tRIzjMLes-Wqn-jhe9r600SrCSVqT8wD/view?usp=sharing
 
 A lightweight collaborative document editor built with Next.js 15, Tiptap and Postgres. It has rich-text editing, file import, role-based sharing and edit-conflict detection.
 
